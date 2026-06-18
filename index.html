@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audit Seni Bina Penukaran: Mozumeat</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FBFBFA;
+            color: #1C1C1E;
+        }
+        .text-bleed {
+            color: #8B0000;
+        }
+        .bg-bleed {
+            background-color: #8B0000;
+        }
+        .border-bleed {
+            border-color: #8B0000;
+        }
+        /* Custom Micro-Animations */
+        @keyframes pulse-subtle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.95; transform: scale(1.01); }
+        }
+        .animate-pulse-subtle {
+            animation: pulse-subtle 3s infinite ease-in-out;
+        }
+        .fade-in {
+            transition: all 0.5s ease-out;
+        }
+        /* Hide scrollbar for custom elements */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-[#8B0000] selection:text-white overflow-x-hidden">
+
+    <!-- Top Premium Brand Bar -->
+    <header class="w-full border-b border-[#E5E5E3] px-6 py-4 mx-auto max-w-7xl flex justify-between items-center text-xs tracking-widest uppercase font-semibold text-[#6C6C70]">
+        <div>CAZZED DIGITAL SOLUTIONS // LALUAN PERTUMBUHAN STRATEGIK</div>
+        <div class="text-bleed flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-bleed inline-block animate-ping"></span>
+            DIAGNOSA KESELURUHAN
+        </div>
+    </header>
+
+    <!-- Hero Section: The Commercial Verdict -->
+    <section class="max-w-7xl mx-auto px-6 pt-20 pb-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-7 space-y-6">
+            <div class="inline-block bg-[#F4F4F3] text-[#1C1C1E] border border-[#E5E5E3] px-3 py-1 rounded-full text-xs font-medium tracking-tight">
+                Laporan Eksklusif Penilaian Komersial (Nilai: RM499)
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold tracking-tight leading-[1.1] text-[#1C1C1E]">
+                Masalah anda bukan <span class="text-[#6C6C70] line-through font-light">Reach</span>.<br>
+                Tetapi <span class="text-bleed font-extrabold">Seni Bina Kepercayaan</span>.
+            </h1>
+            <p class="text-base text-[#6C6C70] leading-relaxed max-w-2xl font-normal">
+                Dalam kategori pembekalan daging segar & sejuk beku di Malaysia, perniagaan anda bergantung penuh kepada kitaran pembelian berulang yang kerap. Kebocoran berlaku kerana pembeli moden tidak menemui struktur kepercayaan digital yang kukuh pada fasa penemuan mereka.
+            </p>
+
+            <!-- Embedded Video Breakdown (VSL Integration) -->
+            <div class="mt-8 space-y-2.5 pt-4 border-t border-[#E5E5E3]/60">
+                <span class="text-[11px] font-bold tracking-wider text-bleed uppercase flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-bleed inline-block"></span>
+                    ▶ TONTON: Sesi Video Diagnosa Kebocoran Hasil Mozumeat (7:22)
+                </span>
+                <div class="aspect-video w-full rounded-xl overflow-hidden border border-[#E5E5E3] shadow-md bg-black">
+                    <iframe 
+                        class="w-full h-full" 
+                        src="https://www.youtube.com/embed/mOgmJe2TaEQ" 
+                        title="Diagnosis Kebocoran Mozumeat" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- Financial Leakage Dashboard Widget -->
+        <div class="lg:col-span-5 bg-white border border-[#E5E5E3] rounded-2xl p-8 shadow-sm relative overflow-hidden animate-pulse-subtle">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-[#8B0000]/5 rounded-bl-full pointer-events-none"></div>
+            <p class="text-xs font-bold tracking-wider text-[#6C6C70] uppercase">Anggaran Kebocoran Hasil Bulanan</p>
+            <div class="mt-4 flex items-baseline gap-1">
+                <span class="text-2xl font-bold text-[#1C1C1E] tracking-tight">RM</span>
+                <span id="leakage-counter" class="text-5xl font-extrabold tracking-tighter text-bleed">960 - 5,760</span>
+            </div>
+            <div class="mt-6 pt-6 border-t border-[#F4F4F3] space-y-4 text-xs text-[#6C6C70]">
+                <div class="flex justify-between">
+                    <span>Trafik Sosial Unik Bulanan:</span>
+                    <span class="font-semibold text-[#1C1C1E]">400 - 800 Pelawat</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>Kadar Keciciran (Trust Gap):</span>
+                    <span class="font-semibold text-bleed">80% - 90% Drop-off</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>Nilai Pesanan Purata (AOV):</span>
+                    <span class="font-semibold text-[#1C1C1E]">RM120 - RM180</span>
+                </div>
+            </div>
+            <div class="mt-6 bg-[#8B0000]/5 text-bleed text-xs p-3 rounded-lg font-medium border border-[#8B0000]/10">
+                Symptom sistemik: Pelawat hadir tetapi lari ke tangan pesaing akibat infrastruktur digital belum bersedia untuk skala komersial besar.
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Interactive Maturity Scorecard -->
+    <section class="border-t border-[#E5E5E3] bg-[#F4F4F3]/50 py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-12 max-w-3xl">
+                <h2 class="text-xs font-bold tracking-wider text-bleed uppercase">01 / Kad Skor Kematangan Digital</h2>
+                <p class="text-2xl md:text-3xl font-bold tracking-tight text-[#1C1C1E] mt-2">
+                    Jurang Antara Arkitek Sistem vs. Pelaksana Visual.
+                </p>
+                <p class="text-sm text-[#6C6C70] mt-2 leading-relaxed">
+                    Skalabiliti perniagaan F&B dibina atas sistem yang boleh dijangka, bukannya kandungan viral yang rawak. Klik mana-mana metrik di bawah untuk melihat penilaian dan ulasan pakar komersial.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Interactive Score List -->
+                <div class="lg:col-span-7 space-y-3" id="scorecard-container">
+                    <!-- Item 1 -->
+                    <div onclick="updateExpertComment('Penjenamaan', '4/10', 'Nama 'MoZuMeat' sangat kuat dan sticky, tetapi identiti visual tidak konsisten. Kelemahan ini membuatkan entiti perniagaan kelihatan seperti projek sampingan (side-hustle) berbanding pembekal utama terpercaya.')" 
+                         class="bg-white border border-bleed p-4 rounded-xl shadow-xs cursor-pointer transition-all hover:border-bleed flex items-center justify-between group score-item">
+                        <div class="space-y-1 w-2/3">
+                            <span class="text-xs font-bold text-[#6C6C70] block">PENJENAMAAN</span>
+                            <div class="w-full bg-[#F4F4F3] h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-bleed h-full rounded-full transition-all duration-500" style="width: 40%"></div>
+                            </div>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight text-bleed bg-[#8B0000]/5 px-3 py-1 rounded-lg">4/10</span>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div onclick="updateExpertComment('Media Sosial', '5/10', 'Jenama aktif di pelbagai saluran (4 platform). Walau bagaimanapun, strategi kandungan sedia ada tidak terarah kepada objektif penukaran komersial yang jelas.')" 
+                         class="bg-white border border-[#E5E5E3] p-4 rounded-xl shadow-xs cursor-pointer transition-all hover:border-[#6C6C70] flex items-center justify-between group score-item">
+                        <div class="space-y-1 w-2/3">
+                            <span class="text-xs font-bold text-[#1C1C1E] block">MEDIA SOSIAL</span>
+                            <div class="w-full bg-[#F4F4F3] h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-[#1C1C1E] h-full rounded-full transition-all duration-500" style="width: 50%"></div>
+                            </div>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight text-[#1C1C1E] bg-[#F4F4F3] px-3 py-1 rounded-lg">5/10</span>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div onclick="updateExpertComment('Laman Web / Katalog', '1/10', 'Ketiadaan terus platform e-dagang atau katalog berpusat adalah jurang paling kritikal yang membunuh kadar penukaran jualan prospek pada titik penemuan.')" 
+                         class="bg-white border border-[#E5E5E3] p-4 rounded-xl shadow-xs cursor-pointer transition-all hover:border-[#6C6C70] flex items-center justify-between group score-item">
+                        <div class="space-y-1 w-2/3">
+                            <span class="text-xs font-bold text-[#1C1C1E] block">LAMAN WEB & KATALOG</span>
+                            <div class="w-full bg-[#F4F4F3] h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-bleed h-full rounded-full transition-all duration-500" style="width: 10%"></div>
+                            </div>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight text-bleed bg-[#8B0000]/5 px-3 py-1 rounded-lg">1/10</span>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div onclick="updateExpertComment('Kepercayaan Pelanggan', '3/10', 'Sijil pengesahan Halal dan koleksi ulasan/testimoni pelanggan langsung tidak kelihatan dengan jelas pada titik penemuan utama profil digital anda.')" 
+                         class="bg-white border border-[#E5E5E3] p-4 rounded-xl shadow-xs cursor-pointer transition-all hover:border-[#6C6C70] flex items-center justify-between group score-item">
+                        <div class="space-y-1 w-2/3">
+                            <span class="text-xs font-bold text-[#1C1C1E] block">KEPERCAYAAN PELANGGAN</span>
+                            <div class="w-full bg-[#F4F4F3] h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-[#1C1C1E] h-full rounded-full transition-all duration-500" style="width: 30%"></div>
+                            </div>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight text-[#1C1C1E] bg-[#F4F4F3] px-3 py-1 rounded-lg">3/10</span>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div onclick="updateExpertComment('Laluan Penukaran', '3/10', 'Proses pesanan manual sepenuhnya mewujudkan geseran (friction) tinggi untuk pengguna moden yang mahukan ketelusan maklumat yang pantas sebelum bertindak.')" 
+                         class="bg-white border border-[#E5E5E3] p-4 rounded-xl shadow-xs cursor-pointer transition-all hover:border-[#6C6C70] flex items-center justify-between group score-item">
+                        <div class="space-y-1 w-2/3">
+                            <span class="text-xs font-bold text-[#1C1C1E] block">LALUAN PENUKARAN</span>
+                            <div class="w-full bg-[#F4F4F3] h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-[#1C1C1E] h-full rounded-full transition-all duration-500" style="width: 30%"></div>
+                            </div>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight text-[#1C1C1E] bg-[#F4F4F3] px-3 py-1 rounded-lg">3/10</span>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div onclick="updateExpertComment('Penjanaan Prospek', '3/10', 'Sistem jualan bergantung 100% secara pasif kepada algoritma jangkauan organik media sosial tanpa kawalan corong pemasaran berbayar yang boleh dijangka.')" 
+                         class="bg-white border border-[#E5E5E3] p-4 rounded-xl shadow-xs cursor-pointer transition-all hover:border-[#6C6C70] flex items-center justify-between group score-item">
+                        <div class="space-y-1 w-2/3">
+                            <span class="text-xs font-bold text-[#1C1C1E] block">PENJANAAN PROSPEK</span>
+                            <div class="w-full bg-[#F4F4F3] h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-[#1C1C1E] h-full rounded-full transition-all duration-500" style="width: 30%"></div>
+                            </div>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight text-[#1C1C1E] bg-[#F4F4F3] px-3 py-1 rounded-lg">3/10</span>
+                    </div>
+                </div>
+
+                <!-- Dynamic Expert Commentary Panel -->
+                <div class="lg:col-span-5 bg-white border border-[#E5E5E3] rounded-2xl p-8 flex flex-col justify-between shadow-sm">
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between border-b border-[#F4F4F3] pb-4">
+                            <h3 class="text-xs font-bold uppercase tracking-wider text-[#6C6C70]">Analisis Kegagalan Pihak Ketiga</h3>
+                            <span id="active-panel-score" class="text-xs font-bold text-bleed bg-[#8B0000]/5 px-2.5 py-0.5 rounded-md">Fokus Awal</span>
+                        </div>
+                        <div>
+                            <h4 id="active-panel-title" class="text-lg font-bold text-[#1C1C1E] tracking-tight">Penjenamaan</h4>
+                            <p id="active-panel-desc" class="text-sm text-[#6C6C70] mt-3 leading-relaxed">
+                                Nama 'MoZuMeat' sangat kuat dan sticky, tetapi identiti visual tidak konsisten. Kelemahan ini membuatkan entiti perniagaan kelihatan seperti projek sampingan (side-hustle) berbanding pembekal utama terpercaya.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-[#F4F4F3] text-xs text-[#6C6C70] leading-relaxed bg-[#FBFBFA] p-4 rounded-xl border border-[#E5E5E3]">
+                        <strong class="text-[#1C1C1E] block mb-1">Nota Strategik:</strong>
+                        Seorang pekerja am (junior hire) atau freelancer sekadar memberikan hantaran media sosial yang estetik atau website asas tanpa logik perniagaan. "Link-in-bio" bukan sistem pesanan yang matang. Arkitek membina enjin penukaran hasil tetap; pelaksana hanya menghasilkan rekaan visual kosmetik.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: The Three Revenue Leaks with Custom Data Visualizations -->
+    <section class="max-w-7xl mx-auto px-6 py-24 space-y-20">
+        <div class="max-w-3xl">
+            <h2 class="text-xs font-bold tracking-wider text-bleed uppercase">02 / Diagnosa Kebocoran Aliran Hasil</h2>
+            <p class="text-3xl md:text-4xl font-bold tracking-tight text-[#1C1C1E] mt-2">
+                Tiga Kebocoran Kritikal Yang Meruntuhkan Potensi LTV Anda.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+            <!-- Leak 1 -->
+            <div class="bg-white border border-[#E5E5E3] rounded-2xl p-8 flex flex-col justify-between shadow-xs transition-all hover:shadow-md">
+                <div class="space-y-6">
+                    <div class="w-10 h-10 rounded-xl bg-[#8B0000]/5 text-bleed flex items-center justify-center font-bold text-sm">3.1</div>
+                    <div>
+                        <h3 class="text-lg font-bold text-[#1C1C1E] tracking-tight">Infrastruktur Kepercayaan yang Ghaib</h3>
+                        <p class="text-xs text-bleed font-semibold mt-1">Punca Akar: Sijil Halal & Testimoni Halimun</p>
+                    </div>
+                    <p class="text-xs text-[#6C6C70] leading-relaxed">
+                        Ketiadaan pengesahan Halal dan bukti sosial yang jelas pada pandangan pertama profil digital (TikTok/FB) menghentikan niat beli prospek Melayu yang sensitif terhadap integriti sumber makanan.
+                    </p>
+
+                    <!-- SVG Data Vis: LTV Loss Curve -->
+                    <div class="bg-[#FBFBFA] p-4 rounded-xl border border-[#E5E5E3] space-y-3">
+                        <span class="text-[10px] font-bold text-[#6C6C70] uppercase block">Impak Jangka Panjang (Kerugian LTV / 12 Bulan)</span>
+                        <svg class="w-full h-24" viewBox="0 0 300 100">
+                            <line x1="0" y1="20" x2="300" y2="20" stroke="#E5E5E3" stroke-width="1" stroke-dasharray="4" />
+                            <line x1="0" y1="80" x2="300" y2="80" stroke="#E5E5E3" stroke-width="1" stroke-dasharray="4" />
+                            <path d="M10 20 Q 150 30 290 90" fill="none" stroke="#8B0000" stroke-width="2.5" />
+                            <circle cx="10" cy="20" r="4" fill="#1C1C1E" />
+                            <circle cx="290" cy="90" r="4" fill="#8B0000" />
+                            <text x="15" y="25" fill="#1C1C1E" font-size="9" font-weight="bold">Pelanggan Baru Masuk</text>
+                            <text x="170" y="85" fill="#8B0000" font-size="9" font-weight="bold">Kerugian: RM5k - RM7k</text>
+                        </svg>
+                        <p class="text-[11px] text-[#6C6C70] leading-tight">Kehilangan setiap satu pelanggan runcit berulang bermaksud kehilangan nilai belian terkumpul yang besar dalam tempoh setahun.</p>
+                    </div>
+                </div>
+                <div class="mt-6 pt-4 border-t border-[#F4F4F3] text-xs font-semibold text-[#1C1C1E]">
+                    Mengapa Sistem Menang: Pengumpulan ulasan automatik bersepadu memastikan bukti sosial sedia menukar trafik menjadi pembeli 24/7.
+                </div>
+            </div>
+
+            <!-- Leak 2 -->
+            <div class="bg-white border border-[#E5E5E3] rounded-2xl p-8 flex flex-col justify-between shadow-xs transition-all hover:shadow-md">
+                <div class="space-y-6">
+                    <div class="w-10 h-10 rounded-xl bg-[#8B0000]/5 text-bleed flex items-center justify-center font-bold text-sm">3.2</div>
+                    <div>
+                        <h3 class="text-lg font-bold text-[#1C1C1E] tracking-tight">Laluan Pesanan Terputus</h3>
+                        <p class="text-xs text-bleed font-semibold mt-1">Punca Akar: Budaya Lapuk "PM Price"</p>
+                    </div>
+                    <p class="text-xs text-[#6C6C70] leading-relaxed">
+                        Tiada katalog berstruktur atau ketelusan harga. Pembeli digital hari ini mahu membuat penilaian kendiri (self-qualification) sebelum menekan butang hubungan WhatsApp.
+                    </p>
+
+                    <!-- SVG Data Vis: Conversion Funnel Dropoff -->
+                    <div class="bg-[#FBFBFA] p-4 rounded-xl border border-[#E5E5E3] space-y-3">
+                        <span class="text-[10px] font-bold text-[#6C6C70] uppercase block">Corong Penukaran Semasa (Trafik vs Pesanan)</span>
+                        <div class="space-y-2 py-2">
+                            <div class="flex items-center gap-2 text-[11px]">
+                                <span class="w-24 text-[#6C6C70] truncate text-right">400-800 Pelawat:</span>
+                                <div class="w-full bg-[#E5E5E3] h-3 rounded-sm overflow-hidden">
+                                    <div class="bg-[#1C1C1E] h-full" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 text-[11px]">
+                                <span class="w-24 text-bleed font-bold text-right">80-90% Hilang:</span>
+                                <div class="w-full bg-[#E5E5E3] h-3 rounded-sm overflow-hidden">
+                                    <div class="bg-bleed h-full" style="width: 15%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-[11px] text-bleed font-bold leading-tight">Mengakibatkan kehilangan unjuran 25-50 pesanan, bersamaan kerugian langsung RM3,000 - RM9,000 hasil jualan sebulan.</p>
+                    </div>
+                </div>
+                <div class="mt-6 pt-4 border-t border-[#F4F4F3] text-xs font-semibold text-[#1C1C1E]">
+                    Mengapa Sistem Menang: Log pesanan telus menapis prospek berkualiti tinggi dan mengurangkan beban tugasan admin WhatsApp anda.
+                </div>
+            </div>
+
+            <!-- Leak 3 -->
+            <div class="bg-white border border-[#E5E5E3] rounded-2xl p-8 flex flex-col justify-between shadow-xs transition-all hover:shadow-md">
+                <div class="space-y-6">
+                    <div class="w-10 h-10 rounded-xl bg-[#8B0000]/5 text-bleed flex items-center justify-center font-bold text-sm">3.3</div>
+                    <div>
+                        <h3 class="text-lg font-bold text-[#1C1C1E] tracking-tight">Defisit Pengekalan Pelanggan</h3>
+                        <p class="text-xs text-bleed font-semibold mt-1">Punca Akar: Pangkalan Data WhatsApp Pasif</p>
+                    </div>
+                    <p class="text-xs text-[#6C6C70] leading-relaxed">
+                        Tiada urutan interaksi susulan sistematik. Anda membiarkan pelanggan lama menguruskan ingatan memori mereka sendiri untuk membeli semula komoditi daging tanpa rangsangan tawaran berjadual.
+                    </p>
+
+                    <!-- Data Component: Locked Revenue Vault -->
+                    <div class="bg-[#FBFBFA] p-4 rounded-xl border border-bleed/20 bg-[#8B0000]/5 flex items-center gap-4">
+                        <div class="p-3 bg-white border border-bleed/10 rounded-xl shadow-xs">
+                            <div class="w-8 h-8 rounded-sm bg-[#1C1C1E] flex flex-col justify-center items-center relative">
+                                <div class="w-3 h-3 rounded-full border-2 border-white/50 mb-0.5"></div>
+                                <div class="w-1 h-2 bg-bleed rounded-xs"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-0.5">
+                            <span class="text-[10px] font-bold text-[#1C1C1E] uppercase block tracking-wider">Potensi Hasil Terbiar</span>
+                            <span class="text-2xl font-extrabold text-bleed tracking-tight">RM7,500</span>
+                            <p class="text-[10px] text-[#6C6C70] leading-none">Berdasarkan hanya 50 pelanggan lama membeli semula (purata RM150) melalui siaran berstrategik.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-6 pt-4 border-t border-[#F4F4F3] text-xs font-semibold text-[#1C1C1E]">
+                    Mengapa Sistem Menang: Strategi retensi yang matang memastikan Kos Pemerolehan Pelanggan (CAC) menurun manakala LTV perniagaan meningkat naik.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Current Assets vs Realized Performance Matrix -->
+    <section class="border-t border-[#E5E5E3] bg-[#1C1C1E] text-white py-20 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            <div class="lg:col-span-4 space-y-4">
+                <h2 class="text-xs font-bold tracking-wider text-bleed uppercase">03 / Matriks Pemetaan Aset Komersial</h2>
+                <p class="text-2xl md:text-3xl font-bold tracking-tight text-white">
+                    Aset Hebat Anda Sedang Dikekang Oleh Ketiadaan Sistem.
+                </p>
+                <p class="text-xs text-[#9E9E9E] leading-relaxed">
+                    Mozumeat mempunyai kelebihan pasaran yang tulen, namun realitinya aset sedia ada belum dikerah untuk menghasilkan pulangan pelaburan (ROI) komersial yang optimum.
+                </p>
+            </div>
+
+            <div class="lg:col-span-8 bg-white/5 border border-white/10 rounded-2xl overflow-hidden shadow-xl text-sm">
+                <!-- Row 1 -->
+                <div class="grid grid-cols-1 md:grid-cols-12 border-b border-white/10 p-5 gap-4 items-center">
+                    <div class="md:col-span-4 font-bold text-white tracking-tight flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 rounded-full bg-bleed"></span> Nama 'MoZuMeat'
+                    </div>
+                    <div class="md:col-span-8 text-[#9E9E9E] text-xs leading-relaxed">
+                        Sangat unik dan mudah diingati (sticky), namun imej identiti visual yang lemah menjadikannya kelihatan seperti perniagaan kecil-kecilan (side-hustle).
+                    </div>
+                </div>
+                <!-- Row 2 -->
+                <div class="grid grid-cols-1 md:grid-cols-12 border-b border-white/10 p-5 gap-4 items-center">
+                    <div class="md:col-span-4 font-bold text-white tracking-tight flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 rounded-full bg-bleed"></span> Kehadiran 4-Platform
+                    </div>
+                    <div class="md:col-span-8 text-[#9E9E9E] text-xs leading-relaxed">
+                        Saluran komunikasi terputus sepenuhnya; tiada sebarang strategi CTA yang seragam atau hala tuju navigasi prospek yang jelas.
+                    </div>
+                </div>
+                <!-- Row 3 -->
+                <div class="grid grid-cols-1 md:grid-cols-12 border-b border-white/10 p-5 gap-4 items-center">
+                    <div class="md:col-span-4 font-bold text-white tracking-tight flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 rounded-full bg-white/40"></span> Kebiasaan WhatsApp-native
+                    </div>
+                    <div class="md:col-span-8 text-[#9E9E9E] text-xs leading-relaxed">
+                        Aset asas ini menjadi halimun dan tersorok kepada pembeli baru kerana ketiadaan pendedahan katalog produk awal yang telus.
+                    </div>
+                </div>
+                <!-- Row 4 -->
+                <div class="grid grid-cols-1 md:grid-cols-12 border-b border-white/10 p-5 gap-4 items-center">
+                    <div class="md:col-span-4 font-bold text-white tracking-tight flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 rounded-full bg-white/40"></span> Google Business Profile
+                    </div>
+                    <div class="md:col-span-8 text-[#9E9E9E] text-xs leading-relaxed">
+                        Profil digital wujud di carian namun langsung tidak dioptimumkan; tiada struktur mekanikal untuk pengumpulan ulasan pelanggan secara sistematik.
+                    </div>
+                </div>
+                <!-- Row 5 -->
+                <div class="grid grid-cols-1 md:grid-cols-12 p-5 gap-4 items-center">
+                    <div class="md:col-span-4 font-bold text-white tracking-tight flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 rounded-full bg-white/40"></span> Tik Tok Presence
+                    </div>
+                    <div class="md:col-span-8 text-[#9E9E9E] text-xs leading-relaxed">
+                        Mempunyai jangkauan capaian organik yang baik melalui penghasilan kandungan video, namun terputus akibat ketiadaan jambatan penukaran (conversion bridge) untuk menukar penonton menjadi pembeli.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Cost of Inaction Interactive Timeline -->
+    <section class="max-w-7xl mx-auto px-6 py-24">
+        <div class="mb-16 text-center max-w-2xl mx-auto space-y-3">
+            <h2 class="text-xs font-bold tracking-wider text-bleed uppercase">04 / Unjuran Garis Masa Komersial</h2>
+            <p class="text-3xl font-bold tracking-tight text-[#1C1C1E]">Kos Kelalaian (Cost of Inaction)</p>
+            <p class="text-xs text-[#6C6C70]">
+                Dalam landskap pasaran daging di Malaysia, jendela fasa persediaan Ramadan adalah penentu mutlak keuntungan tahunan perniagaan anda. Klik mengikut suku tahun untuk melihat risiko operasi.
+            </p>
+        </div>
+
+        <!-- Custom Interactive Tabs Timeline Component -->
+        <div class="w-full space-y-8">
+            <div class="flex justify-start md:justify-center border-b border-[#E5E5E3] gap-4 md:gap-12 overflow-x-auto pb-2 no-scrollbar" id="timeline-tabs">
+                <button onclick="setActiveTimeline('q3-tab', 'Q3 2026: Fasa Persediaan Ramadan', 'Risiko tinggi hanya menangkap limpahan volum jualan sisa (spillover) daripada pasaran, sementara pesaing yang mempunyai sistem matang sudah mula mengunci deposit kepercayaan dan kesetiaan pelanggan utama.')" 
+                        id="q3-tab" class="timeline-btn pb-4 text-sm font-bold border-b-2 border-bleed text-bleed focus:outline-none whitespace-nowrap">
+                    Q3 2026
+                </button>
+                <button onclick="setActiveTimeline('q4-tab', 'Q4 2026: Lonjakan Musim Raya', 'Berlakunya krisis Burnout Operasi & keadaan Restarting from Zero. Tanpa pemanfaatan sistem pengekalan, pasukan anda terpaksa bekerja 10x ganda lebih keras untuk mencari setiap jualan pelanggan baru secara manual, sementara pesaing hanya perlu mengaktifkan senarai broadcast pelanggan matang mereka.')" 
+                        id="q4-tab" class="timeline-btn pb-4 text-sm font-bold border-b-2 border-transparent text-[#6C6C70] hover:text-[#1C1C1E] focus:outline-none whitespace-nowrap">
+                    Q4 2026
+                </button>
+                <button onclick="setActiveTimeline('q1q2-tab', 'Q1 & Q2 2027: Penurunan Baseline Jualan', 'Jurang pertumbuhan organik antara anda dengan pesaing bertukar menjadi jurang pasaran yang terlalu luas. Kos pengiklanan berbayar (ads spend) akan melambung tinggi dan menjadi tidak efisien kerana pesaing sudah pun memiliki ribuan ulasan digital berserta data profil pelanggan lama yang matang.')" 
+                        id="q1q2-tab" class="timeline-btn pb-4 text-sm font-bold border-b-2 border-transparent text-[#6C6C70] hover:text-[#1C1C1E] focus:outline-none whitespace-nowrap">
+                    Q1 & Q2 2027
+                </button>
+            </div>
+
+            <div class="bg-white border border-[#E5E5E3] rounded-2xl p-8 max-w-4xl mx-auto transition-all duration-300 shadow-xs">
+                <div class="flex items-center gap-2 text-bleed font-bold text-xs mb-3">
+                    <span class="w-1.5 h-1.5 rounded-full bg-bleed"></span> AMARAN STRATEGIK KELALAIAN
+                </div>
+                <h3 id="timeline-display-title" class="text-xl font-bold text-[#1C1C1E] tracking-tight">Q3 2026: Fasa Persediaan Ramadan</h3>
+                <p id="timeline-display-desc" class="text-sm text-[#6C6C70] mt-3 leading-relaxed">
+                    Risiko tinggi hanya mendapat "spillover" (pembeli sisa) sementara pesaing yang sistematik mula mengunci kepercayaan pelanggan.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Pathway to Scale & Retainer CTA -->
+    <section class="border-t border-[#E5E5E3] bg-[#F4F4F3]/30 py-24 px-6 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(#8B0000_1px,transparent_1px)] [background-size:16px_16px] opacity-[0.02] pointer-events-none"></div>
+        <div class="max-w-4xl mx-auto text-center space-y-8 relative">
+            <div class="inline-block bg-[#8B0000]/5 text-bleed border border-[#8B0000]/10 px-4 py-1 rounded-full text-xs font-bold tracking-wider uppercase">
+                Jalan Menuju Skala Komersial: Solusi Sistemisasi
+            </div>
+            
+            <h2 class="text-3xl md:text-5xl font-bold tracking-tight text-[#1C1C1E] max-w-3xl mx-auto leading-tight">
+                Bersedia Mengubah Masalah Pemasaran Menjadi <span class="text-bleed">Enjin Penukaran Hasil Ketat</span>.
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-left mt-12 max-w-2xl mx-auto text-xs text-[#6C6C70]">
+                <div class="bg-white p-4 rounded-xl border border-[#E5E5E3] flex gap-3">
+                    <span class="text-bleed font-bold">1</span>
+                    <div>
+                        <strong class="text-[#1C1C1E] block mb-0.5">Infrastruktur Kepercayaan</strong>
+                        Penyatuan signal pengesahan Halal rasmi dan pemaparan testimoni automatik.
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-[#E5E5E3] flex gap-3">
+                    <span class="text-bleed font-bold">2</span>
+                    <div>
+                        <strong class="text-[#1C1C1E] block mb-0.5">Sistem Pesanan MVOS</strong>
+                        Membina laluan pesanan rendah geseran melalui pengurusan katalog digital yang telus.
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-[#E5E5E3] flex gap-3">
+                    <span class="text-bleed font-bold">3</span>
+                    <div>
+                        <strong class="text-[#1C1C1E] block mb-0.5">Strategi Kandungan TikTok</strong>
+                        Peralihan format video edukatif berstruktur tinggi yang menolak trafik ke corong WhatsApp.
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-[#E5E5E3] flex gap-3">
+                    <span class="text-bleed font-bold">4</span>
+                    <div>
+                        <strong class="text-[#1C1C1E] block mb-0.5">Mekanisme Retensi & Slot B2B</strong>
+                        Sistem penyiaran berjadual untuk runcit & pengenalan Wholesale Tiers bagi pengendali F&B.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Premium Retainer Callbox -->
+            <div class="bg-white border border-bleed/30 rounded-2xl p-8 max-w-xl mx-auto shadow-sm space-y-6 mt-12">
+                <div class="flex justify-between items-center border-b border-[#F4F4F3] pb-4">
+                    <div class="text-left">
+                        <span class="text-[10px] font-bold text-[#6C6C70] uppercase tracking-wider block">Pelaburan Pakej Implementasi</span>
+                        <h4 class="text-lg font-bold text-[#1C1C1E]">The Trust Engine Build</h4>
+                    </div>
+                    <span class="text-xl font-black text-bleed tracking-tight">RM8,500 - 14,000</span>
+                </div>
+                <p class="text-xs text-[#6C6C70] text-left leading-relaxed">
+                    Ini adalah fasa pembinaan infrastruktur digital asas selama 6-8 minggu. Ini merupakan pelaburan strategik ke dalam pengukuhan nilai aset tetap perniagaan jangka panjang anda, bukannya kos hangus iklan media sosial yang lebur begitu sahaja.
+                </p>
+                <div class="pt-2">
+                    <a href="https://wa.me/yournumber" class="w-full bg-bleed text-white font-bold text-sm py-4 px-6 rounded-xl block tracking-tight transition-all duration-200 hover:bg-[#660000] shadow-xs active:scale-[0.99]">
+                        Sahkan Slot Projek Suku Tahun 3 (Baki Slot: 1 Sahaja)
+                    </a>
+                </div>
+                <p class="text-[10px] text-[#A22323] font-medium">
+                    Nota Akhir: Laporan bertulis ini adalah diagnosa komersial percuma. Pelaksanaan pembangunan sistem teknik adalah kerja kepakaran berbayar yang memerlukan komitmen penuh.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minimalist Footer -->
+    <footer class="w-full border-t border-[#E5E5E3] px-6 py-8 mx-auto max-w-7xl flex flex-col md:flex-row justify-between items-center text-[11px] text-[#6C6C70] gap-4">
+        <div>&copy; 2026 CAZZED DIGITAL SOLUTIONS. Hak Cipta Terpelihara. Sesi Discovery Mozumeat - Sulit.</div>
+        <div class="flex gap-6">
+            <span>cazzed.my</span>
+            <span>ugotcazzed@gmail.com</span>
+        </div>
+    </footer>
+
+    <!-- Interactive Component Logic Script -->
+    <script>
+        // Interactive Scoring System Component
+        function updateExpertComment(title, score, comment) {
+            document.getElementById('active-panel-title').innerText = title;
+            document.getElementById('active-panel-score').innerText = score;
+            document.getElementById('active-panel-desc').innerText = comment;
+            
+            const items = document.querySelectorAll('.score-item');
+            items.forEach(item => {
+                item.classList.remove('border-bleed');
+                item.classList.add('border-[#E5E5E3]');
+                const label = item.querySelector('span');
+                if(label) label.classList.replace('text-bleed', 'text-[#1C1C1E]');
+            });
+            
+            const activeItem = event.currentTarget;
+            activeItem.classList.remove('border-[#E5E5E3]');
+            activeItem.classList.add('border-bleed');
+        }
+
+        // Interactive Timeline Tabs Component
+        function setActiveTimeline(tabId, title, description) {
+            const buttons = document.querySelectorAll('.timeline-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('border-bleed', 'text-bleed');
+                btn.classList.add('border-transparent', 'text-[#6C6C70]');
+            });
+
+            const targetBtn = document.getElementById(tabId);
+            targetBtn.classList.remove('border-transparent', 'text-[#6C6C70]');
+            targetBtn.classList.add('border-bleed', 'text-bleed');
+
+            document.getElementById('timeline-display-title').innerText = title;
+            document.getElementById('timeline-display-desc').innerText = description;
+        }
+    </script>
+</body>
+</html>
