@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audit Seni Bina Penukaran: Mozumeat</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FBFBFA;
+            color: #1C1C1E;
+        }
+        .text-bleed {
+            color: #8B0000;
+        }
+        .bg-bleed {
+            background-color: #8B0000;
+        }
+        .border-bleed {
+            border-color: #8B0000;
+        }
+        /* Custom Micro-Animations */
+        @keyframes pulse-subtle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.95; transform: scale(1.01); }
+        }
+        .animate-pulse-subtle {
+            animation: pulse-subtle 3s infinite ease-in-out;
+        }
+        .fade-in {
+            transition: all 0.5s ease-out;
+        }
+        /* Hide scrollbar for custom elements */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-[#8B0000] selection:text-white overflow-x-hidden">
+
+    <!-- Top Premium Brand Bar -->
+    <header class="w-full border-b border-[#E5E5E3] px-6 py-4 mx-auto max-w-7xl flex justify-between items-center text-xs tracking-widest uppercase font-semibold text-[#6C6C70]">
+        <div>CAZZED DIGITAL SOLUTIONS // LALUAN PERTUMBUHAN STRATEGIK</div>
+        <div class="text-bleed flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-bleed inline-block animate-ping"></span>
+            DIAGNOSA KESELURUHAN (EDISI SEMAKAN)
+        </div>
+    </header>
+
+    <!-- Hero Section: The Commercial Verdict -->
+    <section class="max-w-7xl mx-auto px-6 pt-20 pb-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-7 space-y-6">
+            <div class="inline-block bg-[#F4F4F3] text-[#1C1C1E] border border-[#E5E5E3] px-3 py-1 rounded-full text-xs font-medium tracking-tight">
+                Laporan Eksklusif Penilaian Komersial & Analisis Pesaing (Jun 2026 // SULIT)
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold tracking-tight leading-[1.1] text-[#1C1C1E]">
+                Anda tidak ada masalah pemasaran.<br>
+                Anda ada masalah <span class="text-bleed font-extrabold">Kepercayaan (Trust)</span>.
+            </h1>
+            <p class="text-base text-[#6C6C70] leading-relaxed max-w-2xl font-normal">
+                Mozumeat mempunyai asas komersial yang sangat kukuh dengan trafik organik TikTok yang tinggi. Namun, ini realiti pahitnya: Sesiapa sahaja yang menemui anda hari ini tidak dapat mengesahkan sijil halal, tidak tahu harga produk, dan tiada ulasan pelanggan terdahulu. Mereka beredar kerana <strong>Infrastruktur Kepercayaan</strong> di sekeliling produk tidak wujud, manakala pesaing luar sudah menyediakan sistem layan diri yang telus.
+            </p>
+
+            <!-- Embedded Video Breakdown (VSL Integration) -->
+            <div class="mt-8 space-y-2.5 pt-4 border-t border-[#E5E5E3]/60">
+                <span class="text-[11px] font-bold tracking-wider text-bleed uppercase flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-bleed inline-block"></span>
+                    ▶ TONTON: Sesi Video Diagnosa Kebocoran Hasil Mozumeat (7:22)
+                </span>
+                <div class="aspect-video w-full rounded-xl overflow-hidden border border-[#E5E5E3] shadow-md bg-black">
+                    <iframe 
+                        class="w-full h-full" 
+                        src="https://www.youtube.com/embed/mOgmJe2TaEQ" 
+                        title="Diagnosis Kebocoran Mozumeat" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- Financial Leakage Dashboard Widget -->
+        <div class="lg:col-span-5 bg-white border border-[#E5E5E3] rounded-2xl p-8 shadow-sm relative overflow-hidden animate-pulse-subtle">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-[#8B0000]/5 rounded-bl-full pointer-events-none"></div>
+            <p class="text-xs font-bold tracking-wider text-[#6C6C70] uppercase">Anggaran Kebocoran Hasil Bulanan</p>
+            <div class="mt-4 flex items-baseline gap-1">
+                <span class="text-2xl font-bold text-[#1C1C1E] tracking-tight">RM</span>
+                <span id="leakage-counter" class="text-5xl font-extrabold tracking-tighter text-bleed">960 - 5,760</span>
+            </div>
+            <div class="mt-6 pt-6 border-t border-[#F4F4F3] space-y-4 text-xs text-[#6C6C70]">
+                <div class="flex justify-between">
+                    <span>Trafik Sosial Unik Bulanan:</span>
+                    <span class="font-semibold text-[#1C1C1E]">400 - 800 Pelawat</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>Kadar Keciciran (Trust Gap):</span>
+                    <span class="font-semibold text-bleed">80% - 90% Drop-off</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>Nilai Pesanan Purata (AOV):</span>
+                    <span class="font-semibold text-[#1C1C1E]">RM120 - RM180</span>
+                </div>
+            </div>
+            <div class="mt-6 bg-[#8B0000]/5 text-bleed text-xs p-3 rounded-lg font-medium border border-[#8B0000]/10">
+                Potensi jualan ini hilang begitu sahaja kepada pesaing luar sebelum pelawat sempat menekan butang WhatsApp anda akibat ketiadaan infrastruktur digital yang telus.
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Interactive Maturity Scorecard -->
+    <section class="border-t border-[#E5E5E3] bg-[#F4F4F3]/50 py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-12 max-w-3xl">
+                <h2 class="text-xs font-bold tracking-wider text-bleed uppercase">01 / Kad Skor Kematangan Digital</h2>
+                <p class="text-2xl md:text-3xl font-bold tracking-tight text-[#1C1C1E] mt-2">
+                    Penilaian Awal Aliran Trafik Mozumeat
+                </p>
+                <p class="text-sm text-[#6C6C70] mt-2 leading-relaxed">
+                    Trafik organik tinggi yang dijana oleh TikTok terbazir begitu sahaja tanpa strategi penukaran yang sengaja. Klik mana-mana kawasan audit untuk melihat impak komersial sebenar.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Interactive Score List -->
+                <div class="lg:col-span-7 space-y-3" id="scorecard-container">
+                    <!-- Item 1 -->
+                    <div onclick="updateExpertComment('Penjenamaan & Visual', '4/10', 'Nama \'MoZuMeat\' sangat kuat dan ada personaliti tersendiri. Namun, identiti visual tidak konsisten kerana tiada palet warna tetap atau logo rasmi yang disatukan, menyebabkan perniagaan kelihatan seperti projek sampingan (side-hustle) kecil, bukannya operasi pembekal yang stabil.')" 
+                         class="bg-white border border-bleed p-4 rounded-xl shadow-xs cursor-pointer transition-all hover:border-bleed flex items-center justify-between group score-item">
+                        <div class="space-y-1 w-2/3">
+                            <span class="text-xs font-bold text-[#6C6C70] block">PENJENAMAAN & VISUAL</span>
+                            <div class="w-full bg-[#F4F4F3] h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-bleed h-full rounded-full transition-all duration-500" style="width: 40%"></div>
+                            </div>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight text-bleed bg-[#8B0000]/5 px-3 py-1 rounded-lg">4/10</span>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div onclick="updateExpertComment('Sijil Halal & Kepercayaan', '3/10', 'Tiada sijil halal dipaparkan secara jelas pada profil utama atau media sosial. Ditambah dengan ketiadaan ulasan (reviews) atau testimoni pelanggan semasa penemuan awal, pelanggan kali pertama berasa ragu-ragu untuk menghantar wang ke akaun asing.')" 
+                         class="bg-white border border-[#E5E5E3] p-4 rounded-xl shadow-xs cursor-pointer transition-all hover:border-[#6C6C70] flex items-center justify-between group score-item">
+                        <div class="space-y-1 w-2/3">
+                            <span class="text-xs font-bold text-[#1C1C1E] block">SIJIL HALAL & KEPERCAYAAN</span>
+                            <div class="w-full bg-[#F4F4F3] h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-bleed h-full rounded-full transition-all duration-500" style="width: 30%"></div>
+                            </div>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight text-bleed bg-[#8B0000]/5 px-3 py-1 rounded-lg">3/10</span>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div onclick="updateExpertComment('Laluan Konversi (CTA)', '3/10', 'Ketiadaan laman web mahupun katalog produk digital yang telus. Laluan dari \'Tonton TikTok\' kepada \'WhatsApp & Beli\' mempunyai terlalu banyak langkah manual. Pelanggan tidak boleh menyaring harga sendiri lalu memilih untuk keluar berbanding bertanya.')" 
+                         class="bg-white border border-[#E5E5E3] p-4 rounded-xl shadow-xs cursor-pointer transition-all hover:border-[#6C6C70] flex items-center justify-between group score-item">
+                        <div class="space-y-1 w-2/3">
+                            <span class="text-xs font-bold text-[#1C1C1E] block">LALUAN KONVERSI (CTA)</span>
+                            <div class="w-full bg-[#F4F4F3] h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-bleed h-full rounded-full transition-all duration-500" style="width: 30%"></div>
+                            </div>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight text-bleed bg-[#8B0000]/5 px-3 py-1 rounded-lg">3/10</span>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div onclick="updateExpertComment('Media Sosial & TikTok', '5/10', 'Hadir secara aktif di Facebook, TikTok, Threads, dan Google Business Profile. Walau bagaimanapun, kekerapan (frekuensi) hantaran dan kualiti visual daging (seperti kesegaran dan ketepatan potongan) adalah sangat bervariasi dan tidak diseragamkan.')" 
+                         class="bg-white border border-[#E5E5E3] p-4 rounded-xl shadow-xs cursor-pointer transition-all hover:border-[#6C6C70] flex items-center justify-between group score-item">
+                        <div class="space-y-1 w-2/3">
+                            <span class="text-xs font-bold text-[#1C1C1E] block">MEDIA SOSIAL & TIKTOK</span>
+                            <div class="w-full bg-[#F4F4F3] h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-[#1C1C1E] h-full rounded-full transition-all duration-500" style="width: 50%"></div>
+                            </div>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight text-[#1C1C1E] bg-[#F4F4F3] px-3 py-1 rounded-lg">5/10</span>
+                    </div>
+                </div>
+
+                <!-- Dynamic Expert Commentary Panel -->
+                <div class="lg:col-span-5 bg-white border border-[#E5E5E3] rounded-2xl p-8 flex flex-col justify-between shadow-sm">
+                    <div class="space-y-6">
+                        <div class="flex items-center justify-between border-b border-[#F4F4F3] pb-4">
+                            <h3 class="text-xs font-bold uppercase tracking-wider text-[#6C6C70]">Analisis Impak Komersial</h3>
+                            <span id="active-panel-score" class="text-xs font-bold text-bleed bg-[#8B0000]/5 px-2.5 py-0.5 rounded-md">Fokus Awal</span>
+                        </div>
+                        <div>
+                            <h4 id="active-panel-title" class="text-lg font-bold text-[#1C1C1E] tracking-tight">Penjenamaan & Visual</h4>
+                            <p id="active-panel-desc" class="text-sm text-[#6C6C70] mt-3 leading-relaxed">
+                                Nama 'MoZuMeat' sangat kuat dan ada personaliti tersendiri. Namun, identiti visual tidak konsisten kerana tiada palet warna tetap atau logo rasmi yang disatukan, menyebabkan perniagaan kelihatan seperti projek sampingan (side-hustle) kecil, bukannya operasi pembekal yang stabil.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-[#F4F4F3] text-xs text-[#6C6C70] leading-relaxed bg-[#FBFBFA] p-4 rounded-xl border border-[#E5E5E3]">
+                        <strong class="text-[#1C1C1E] block mb-1">Nota Strategik Audit:</strong>
+                        Masalah ini tidak boleh diselesaikan oleh pekerja am (junior hire) secara kosmetik. Membina sistem pengumpulan ulasan automatik di Google Business Profile dan menyatukan semula sistem kepercayaan merentasi media sosial memerlukan reka bentuk seni bina digital yang matang.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: The Three Revenue Leaks with Custom Data Visualizations -->
+    <section class="max-w-7xl mx-auto px-6 py-24 space-y-20">
+        <div class="max-w-3xl">
+            <h2 class="text-xs font-bold tracking-wider text-bleed uppercase">02 / Diagnosa Kebocoran Aliran Hasil</h2>
+            <p class="text-3xl md:text-4xl font-bold tracking-tight text-[#1C1C1E] mt-2">
+                3 Jurang Besar Yang Membunuhi Jualan Organik Anda.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+            <!-- Leak 1 -->
+            <div class="bg-white border border-[#E5E5E3] rounded-2xl p-8 flex flex-col justify-between shadow-xs transition-all hover:shadow-md">
+                <div class="space-y-6">
+                    <div class="w-10 h-10 rounded-xl bg-[#8B0000]/5 text-bleed flex items-center justify-center font-bold text-sm">Gap 1</div>
+                    <div>
+                        <h3 class="text-lg font-bold text-[#1C1C1E] tracking-tight">Infrastruktur Kepercayaan Tidak Wujud</h3>
+                        <p class="text-xs text-bleed font-semibold mt-1">Sebab Utama: Bukti Halal & Ulasan Tersorok</p>
+                    </div>
+                    <p class="text-xs text-[#6C6C70] leading-relaxed">
+                        Jurang antara penemuan di TikTok dengan keyakinan untuk melakukan transaksi adalah sangat luas. Tiada isyarat kepercayaan konkrit yang dipamerkan secara berpusat.
+                    </p>
+
+                    <!-- SVG Data Vis: LTV Loss Curve -->
+                    <div class="bg-[#FBFBFA] p-4 rounded-xl border border-[#E5E5E3] space-y-3">
+                        <span class="text-[10px] font-bold text-[#6C6C70] uppercase block">Anggaran Kerugian Nilai Pelanggan (LTV Setahun)</span>
+                        <svg class="w-full h-24" viewBox="0 0 300 100">
+                            <line x1="0" y1="20" x2="300" y2="20" stroke="#E5E5E3" stroke-width="1" stroke-dasharray="4" />
+                            <line x1="0" y1="80" x2="300" y2="80" stroke="#E5E5E3" stroke-width="1" stroke-dasharray="4" />
+                            <path d="M10 20 Q 150 30 290 90" fill="none" stroke="#8B0000" stroke-width="2.5" />
+                            <circle cx="10" cy="20" r="4" fill="#1C1C1E" />
+                            <circle cx="290" cy="90" r="4" fill="#8B0000" />
+                            <text x="15" y="25" fill="#1C1C1E" font-size="9" font-weight="bold">Pelanggan Baharu Cicir</text>
+                            <text x="160" y="85" fill="#8B0000" font-size="9" font-weight="bold">LTV Hilang: RM5k - RM7k</text>
+                        </svg>
+                        <p class="text-[11px] text-[#6C6C70] leading-tight">Memandangkan barangan daging dibeli secara berkala (setiap 1-2 minggu), kehilangan prospek bermakna anda kehilangan aliran tunai jangka panjang.</p>
+                    </div>
+                </div>
+                <div class="mt-6 pt-4 border-t border-[#F4F4F3] text-xs font-semibold text-[#1C1C1E]">
+                    Saranan: Penyatuan elemen kepercayaan autotentik dalam setiap format konten secara terancang.
+                </div>
+            </div>
+
+            <!-- Leak 2 -->
+            <div class="bg-white border border-[#E5E5E3] rounded-2xl p-8 flex flex-col justify-between shadow-xs transition-all hover:shadow-md">
+                <div class="space-y-6">
+                    <div class="w-10 h-10 rounded-xl bg-[#8B0000]/5 text-bleed flex items-center justify-center font-bold text-sm">Gap 2</div>
+                    <div>
+                        <h3 class="text-lg font-bold text-[#1C1C1E] tracking-tight">Tiada Laluan Laluan Jelas ke Pesanan</h3>
+                        <p class="text-xs text-bleed font-semibold mt-1">Sebab Utama: Budaya Kuno Manual "PM Tepi"</p>
+                    </div>
+                    <p class="text-xs text-[#6C6C70] leading-relaxed">
+                        Apabila prospek yang tertarik di media sosial mahu membeli, mereka berhadapan jalan buntu kerana tiada paparan senarai produk dan harga yang telus berbanding e-dagang pesaing.
+                    </p>
+
+                    <!-- SVG Data Vis: Conversion Funnel Dropoff -->
+                    <div class="bg-[#FBFBFA] p-4 rounded-xl border border-[#E5E5E3] space-y-3">
+                        <span class="text-[10px] font-bold text-[#6C6C70] uppercase block">Keciciran Corong Penukaran Bulanan</span>
+                        <div class="space-y-2 py-2">
+                            <div class="flex items-center gap-2 text-[11px]">
+                                <span class="w-24 text-[#6C6C70] truncate text-right">Pelawat Minat:</span>
+                                <div class="w-full bg-[#E5E5E3] h-3 rounded-sm overflow-hidden">
+                                    <div class="bg-[#1C1C1E] h-full" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 text-[11px]">
+                                <span class="w-24 text-bleed font-bold text-right">Laluan Rumit:</span>
+                                <div class="w-full bg-[#E5E5E3] h-3 rounded-sm overflow-hidden">
+                                    <div class="bg-bleed h-full" style="width: 15%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-[11px] text-bleed font-bold leading-tight">Kehilangan sekitar 25-50 pesanan sebulan. Ini membawa kepada kerugian nyata sebanyak RM3,000 - RM9,000 sebulan.</p>
+                    </div>
+                </div>
+                <div class="mt-6 pt-4 border-t border-[#F4F4F3] text-xs font-semibold text-[#1C1C1E]">
+                    Saranan: Gantikan pautan bio biasa kepada sistem logik hantaran katalog digital yang dioptimumkan.
+                </div>
+            </div>
+
+            <!-- Leak 3 -->
+            <div class="bg-white border border-[#E5E5E3] rounded-2xl p-8 flex flex-col justify-between shadow-xs transition-all hover:shadow-md">
+                <div class="space-y-6">
+                    <div class="w-10 h-10 rounded-xl bg-[#8B0000]/5 text-bleed flex items-center justify-center font-bold text-sm">Gap 3</div>
+                    <div>
+                        <h3 class="text-lg font-bold text-[#1C1C1E] tracking-tight">Pelanggan Sedia Ada Dibiarkan Sepi</h3>
+                        <p class="text-xs text-bleed font-semibold mt-1">Sebab Utama: Zero Retention & Tiada Re-engagement</p>
+                    </div>
+                    <p class="text-xs text-[#6C6C70] leading-relaxed">
+                        Aset terbesar pembekal daging sejuk beku ialah pembelian berulang setiap 2 minggu. Mozumeat didapati tidak mempunyai senarai siaran (broadcast list) atau pakej bulanan tetap.
+                    </p>
+
+                    <!-- Data Component: Locked Revenue Vault -->
+                    <div class="bg-[#FBFBFA] p-4 rounded-xl border border-bleed/20 bg-[#8B0000]/5 flex items-center gap-4">
+                        <div class="p-3 bg-white border border-bleed/10 rounded-xl shadow-xs">
+                            <div class="w-8 h-8 rounded-sm bg-[#1C1C1E] flex flex-col justify-center items-center relative">
+                                <div class="w-3 h-3 rounded-full border-2 border-white/50 mb-0.5"></div>
+                                <div class="w-1 h-2 bg-bleed rounded-xs"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-0.5">
+                            <span class="text-[10px] font-bold text-[#1C1C1E] uppercase block tracking-wider">Hasil Berulang Terlepas (Recurring Revenue)</span>
+                            <span class="text-2xl font-extrabold text-bleed tracking-tight">RM7,500</span>
+                            <p class="text-[10px] text-[#6C6C70] leading-none">Berdasarkan andaian 50 pelanggan lama membeli RM150 sebulan menerusi sistem peringatan siaran tanpa kos iklan.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-6 pt-4 border-t border-[#F4F4F3] text-xs font-semibold text-[#1C1C1E]">
+                    Saranan: Bina sistem automasi susulan database untuk mengunci pesanan tetap pengguna.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Market Positioning Check & Competitor Analysis -->
+    <section class="border-t border-[#E5E5E3] bg-[#1C1C1E] text-white py-20 px-6">
+        <div class="max-w-7xl mx-auto space-y-12">
+            <div class="max-w-3xl space-y-4">
+                <h2 class="text-xs font-bold tracking-wider text-bleed uppercase">03 / Pemetaan Kedudukan Pasaran (Market Positioning)</h2>
+                <p class="text-2xl md:text-3xl font-bold tracking-tight text-white">
+                    Mozumeat Bertembung Secara Langsung Dengan 3 Pesaing Matang.
+                </p>
+                <p class="text-xs text-[#9E9E9E] leading-relaxed">
+                    Anda tidak lagi bersaing dalam ruang yang kabur. Pesaing di bawah telah menstandardkan operasi digital mereka untuk merebut pasaran Direct-to-Consumer (D2C) di Malaysia.
+                </p>
+            </div>
+
+            <!-- Responsive Competitor Matrix Table -->
+            <div class="w-full bg-white/5 border border-white/10 rounded-2xl overflow-hidden shadow-xl overflow-x-auto no-scrollbar">
+                <table class="w-full text-left border-collapse min-w-[700px]">
+                    <thead>
+                        <tr class="border-b border-white/10 bg-white/[0.02] text-xs font-bold uppercase tracking-wider text-[#9E9E9E]">
+                            <th class="p-5">Ciri / Kelebihan</th>
+                            <th class="p-5 text-white bg-bleed/20 border-x border-white/5">Mozumeat</th>
+                            <th class="p-5">1. Meatbox (meatbox.my)</th>
+                            <th class="p-5">2. TME Grocery (tmegrocery.com)</th>
+                            <th class="p-5">3. Al-Ansar Premium</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-xs text-[#9E9E9E] divide-y divide-white/10">
+                        <tr>
+                            <td class="p-5 font-bold text-white">Kekuatan Nama Jenama</td>
+                            <td class="p-5 text-white bg-bleed/10 border-x border-white/5 font-semibold">Sangat Kuat & Unik (Sticky & ada personaliti)</td>
+                            <td class="p-5">Sederhana-Kuat (Moden, fungsi-sentrik)</td>
+                            <td class="p-5">Kuat (Kedudukan pakar/premium)</td>
+                            <td class="p-5">Sangat Kuat (Reputasi Halal Melayu-Muslim sedia ada)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-bold text-white">Corong Jualan (Funnel)</td>
+                            <td class="p-5 text-bleed bg-bleed/10 border-x border-white/5 font-bold">Sangat Manual (TikTok → Chat WhatsApp)</td>
+                            <td class="p-5 text-white font-medium">Automatik (Laman E-Commerce / Self-checkout)</td>
+                            <td class="p-5 text-white font-medium">Hibrid (Web pintar & Integrasi Kedai Fizikal)</td>
+                            <td class="p-5 text-white font-medium">Sistemik (Pesanan web & rangkaian pengedar)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-bold text-white">Katalog & Harga Telus</td>
+                            <td class="p-5 text-bleed bg-bleed/10 border-x border-white/5 font-bold">X (Tidak Kelihatan / PM Tepi)</td>
+                            <td class="p-5">✓ (Sangat telus, ada set kombo keluarga)</td>
+                            <td class="p-5">✓ (Sangat telus, dikemas kini mengikut gred/berat)</td>
+                            <td class="p-5">✓ (Paparan katalog produk sejuk beku yang jelas)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-bold text-white">Infrastruktur Kepercayaan</td>
+                            <td class="p-5 text-bleed bg-bleed/10 border-x border-white/5 font-bold">Lemah / Tersorok (Sijil & review tidak jelas)</td>
+                            <td class="p-5">Kuat (Fokus jaminan penghantaran & kesegaran)</td>
+                            <td class="p-5">Sangat Kuat (Ulasan Google tinggi & imej profesional)</td>
+                            <td class="p-5 text-white font-semibold">Sangat Dominan (Pengesahan Halal JAKIM teras jenama)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-5 font-bold text-white">Kehadiran Media Sosial</td>
+                            <td class="p-5 text-white bg-bleed/10 border-x border-white/5 font-semibold">Aktif (Capaian Organik TikTok Tinggi)</td>
+                            <td class="p-5">Sederhana (Bergantung tinggi pada iklan Ads)</td>
+                            <td class="p-5">Sederhana (Fokus konten gaya hidup & masakan)</td>
+                            <td class="p-5">Rendah-Sederhana (Bergantung pada profil korporat)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Deep Gap Analysis Box -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 text-xs">
+                <div class="bg-white/5 border border-white/10 p-5 rounded-xl space-y-2">
+                    <span class="text-bleed font-bold tracking-wider block uppercase">Jurang Kecekapan Operasi</span>
+                    <p class="text-[#9E9E9E] leading-relaxed">
+                        Pesaing seperti <strong>Meatbox</strong> dan <strong>TME Grocery</strong> membuang tabiat lama "PM tepi". Mereka membenarkan pembeli menyaring bajet dan membayar terus secara layan diri, sedangkan Mozumeat memaksa prospek menunggu respons WhatsApp secara manual yang meningkatkan kadar keciciran trafik.
+                    </p>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-5 rounded-xl space-y-2">
+                    <span class="text-bleed font-bold tracking-wider block uppercase">Jurang Pengesahan Status</span>
+                    <p class="text-[#9E9E9E] leading-relaxed">
+                        <strong>Al-Ansar Premium Food</strong> mendominasi minda pengguna Muslim-Melayu kerana autoriti jaminan Halal mereka dipasakkan secara agresif pada barisan hadapan jenama. Mozumeat mempunyai produk yang setanding, namun memilih untuk "menyembunyikan" pengesahan ini daripada pelawat awal.
+                    </p>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-5 rounded-xl space-y-2">
+                    <span class="text-white font-bold tracking-wider block uppercase">Kelebihan Unik Terbazir</span>
+                    <p class="text-[#9E9E9E] leading-relaxed">
+                        Ketiga-tiga pesaing utama mempunyai satu kelemahan ketara—mereka kaku dan tidak mampu membina personaliti yang intim secara organik di TikTok seaktif Mozumeat. Sekiranya Mozumeat menghubungkan enjin konten TikTok sedia ada dengan sistem katalog digital yang telus dan isyarat kepercayaan kukuh, anda akan mendominasi pasaran dengan kos pemerolehan (CAC) terendah.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Cost of Inaction Interactive Timeline -->
+    <section class="max-w-7xl mx-auto px-6 py-24">
+        <div class="mb-16 text-center max-w-2xl mx-auto space-y-3">
+            <h2 class="text-xs font-bold tracking-wider text-bleed uppercase">04 / Unjuran Garis Masa Komersial</h2>
+            <p class="text-3xl font-bold tracking-tight text-[#1C1C1E]">Kos Kelalaian (Cost of Inaction)</p>
+            <p class="text-xs text-[#6C6C70]">
+                Sistem digital bertindak seperti akaun simpanan automatik: infrastruktur yang dibina hari ini akan mengumpul ulasan, pengikut, dan pelanggan tetap yang membesar secara komposit untuk 12 bulan akan datang. Klik mengikut suku tahun untuk melihat unjuran impak pasaran di Malaysia.
+            </p>
+        </div>
+
+        <!-- Custom Interactive Tabs Timeline Component -->
+        <div class="w-full space-y-8">
+            <div class="flex justify-start md:justify-center border-b border-[#E5E5E3] gap-4 md:gap-12 overflow-x-auto pb-2 no-scrollbar" id="timeline-tabs">
+                <button onclick="setActiveTimeline('q3-tab', 'Q3 2026 // Fasa Persediaan Ramadan', 'Penguya mula menapis dan memilih pembekal daging tetap mereka sebelum bulan puasa bermula. Pembekal seperti Meatbox dan Al-Ansar yang mempunyai harga telus serta tanda halal yang jelas akan mengunci pasaran ini lebih awal. Mozumeat perlu bertindak memotong pasaran ini dengan membina enjin kepercayaan digital sekarang.')" 
+                        id="q3-tab" class="timeline-btn pb-4 text-sm font-bold border-b-2 border-bleed text-bleed focus:outline-none whitespace-nowrap">
+                    Q3 2026
+                </button>
+                <button onclick="setActiveTimeline('q4-tab', 'Q4 2026 // Lonjakan Ramadan & Hari Raya', 'Waktu jualan paling gila dalam setahun di Malaysia. Pesaing yang sudah mempunyai sistem penahanan (retention) hanya perlu menghantar satu mesej broadcast untuk mendapatkan jualan pukal automatik. Tanpa sistem ini, anda terpaksa membuang masa mencari pembeli baharu secara manual bagi setiap kilogram daging.')" 
+                        id="q4-tab" class="timeline-btn pb-4 text-sm font-bold border-b-2 border-transparent text-[#6C6C70] hover:text-[#1C1C1E] focus:outline-none whitespace-nowrap">
+                    Q4 2026
+                </button>
+                <button onclick="setActiveTimeline('q1q2-tab', 'Q1 - Q2 2027 // Structural Drag & Kekangan Skala', 'Jurang organik antara anda dan pesaing semakin melebar jauh. Tanpa sistem tempahan automatik, pengasas (founder) terpaksa menjadi ejen khidmat pelanggan 24/7 untuk menjawab WhatsApp secara manual, sekaligus mengehadkan keupayaan untuk mengembangkan operasi produk pembekalan ke tahap yang lebih besar.')" 
+                        id="q1q2-tab" class="timeline-btn pb-4 text-sm font-bold border-b-2 border-transparent text-[#6C6C70] hover:text-[#1C1C1E] focus:outline-none whitespace-nowrap">
+                    Q1 & Q2 2027
+                </button>
+            </div>
+
+            <div class="bg-white border border-[#E5E5E3] rounded-2xl p-8 max-w-4xl mx-auto transition-all duration-300 shadow-xs">
+                <div class="flex items-center gap-2 text-bleed font-bold text-xs mb-3">
+                    <span class="w-1.5 h-1.5 rounded-full bg-bleed"></span> AMARAN STRATEGIK GARIS MASA PASARAN MALAYSIA
+                </div>
+                <h3 id="timeline-display-title" class="text-xl font-bold text-[#1C1C1E] tracking-tight">Q3 2026 // Fasa Persediaan Ramadan</h3>
+                <p id="timeline-display-desc" class="text-sm text-[#6C6C70] mt-3 leading-relaxed">
+                    Pengguna mula menapis dan memilih pembekal daging tetap mereka sebelum bulan puasa bermula. Pembekal seperti Meatbox dan Al-Ansar yang mempunyai harga telus serta tanda halal yang jelas akan mengunci pasaran ini lebih awal. Mozumeat perlu bertindak memotong pasaran ini dengan membina enjin kepercayaan digital sekarang.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Pathway to Scale & Retainer CTA -->
+    <section class="border-t border-[#E5E5E3] bg-[#F4F4F3]/30 py-24 px-6 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(#8B0000_1px,transparent_1px)] [background-size:16px_16px] opacity-[0.02] pointer-events-none"></div>
+        <div class="max-w-4xl mx-auto text-center space-y-8 relative">
+            <div class="inline-block bg-[#8B0000]/5 text-bleed border border-[#8B0000]/10 px-4 py-1 rounded-full text-xs font-bold tracking-wider uppercase">
+                STRATEGI PELAKSANAAN: PROGRAM "THE TRUST ENGINE" (6-8 MINGGU)
+            </div>
+            
+            <h2 class="text-3xl md:text-5xl font-bold tracking-tight text-[#1C1C1E] max-w-3xl mx-auto leading-tight">
+                Menyumbat Punca Kebocoran Jualan Anda <span class="text-bleed">Serta-Merta Berbanding Pesaing</span>.
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-left mt-12 max-w-2xl mx-auto text-xs text-[#6C6C70]">
+                <div class="bg-white p-4 rounded-xl border border-[#E5E5E3] flex gap-3">
+                    <span class="text-bleed font-bold">1</span>
+                    <div>
+                        <strong class="text-[#1C1C1E] block mb-0.5">Sistem Identiti Visual</strong>
+                        Penstrukturan logo dan jenama yang konsisten untuk pembungkusan dan semua profil media sosial bagi menandingi imej profesional *TME Grocery*.
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-[#E5E5E3] flex gap-3">
+                    <span class="text-bleed font-bold">2</span>
+                    <div>
+                        <strong class="text-[#1C1C1E] block mb-0.5">Infrastruktur Kepercayaan</strong>
+                        Integrasi paparan halal yang jelas (menyasarkan pasaran *Al-Ansar*), arsitektur konten bukti kesegaran, dan strategi kutipan ulasan Google Business secara sistematik.
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-[#E5E5E3] flex gap-3">
+                    <span class="text-bleed font-bold">3</span>
+                    <div>
+                        <strong class="text-[#1C1C1E] block mb-0.5">Sistem Katalog Minimum (MVP Order Path)</strong>
+                        Pembinaan katalog produk digital ringan dengan integrasi terus ke sistem tempahan WhatsApp bagi memberikan ketelusan harga meniru model *Meatbox*.
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-[#E5E5E3] flex gap-3">
+                    <span class="text-bleed font-bold">4</span>
+                    <div>
+                        <strong class="text-[#1C1C1E] block mb-0.5">Sistem Retensi WhatsApp & Konten TikTok</strong>
+                        Templat siaran (broadcast), mekanik kombo bulanan untuk retensi pelanggan, serta rangka kerja video mingguan berasaskan edukasi potongan daging di TikTok secara agresif.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Premium Retainer Callbox -->
+            <div class="bg-white border border-bleed/30 rounded-2xl p-8 max-w-xl mx-auto shadow-sm space-y-6 mt-12">
+                <div class="flex justify-between items-center border-b border-[#F4F4F3] pb-4">
+                    <div class="text-left">
+                        <span class="text-[10px] font-bold text-[#6C6C70] uppercase tracking-wider block">Nilai Pelaburan Pembangunan</span>
+                        <h4 class="text-lg font-bold text-[#1C1C1E]">Pakej Pembinaan Sistem</h4>
+                    </div>
+                    <span class="text-xl font-black text-bleed tracking-tight">RM8,500 - 14,000</span>
+                </div>
+                <p class="text-xs text-[#6C6C70] text-left leading-relaxed">
+                    Terma: 50% permulaan, 50% selepas penyerahan tugasan selesai. Selesai fasa implementasi digital ini, hak milik mutlak ke atas seluruh aset sistem digital asas yang dibina adalah milik Mozumeat sepenuhnya tanpa sebarang kos tersorok.
+                </p>
+                <div class="pt-2">
+                    <a href="https://wa.me/yournumber" class="w-full bg-bleed text-white font-bold text-sm py-4 px-6 rounded-xl block tracking-tight transition-all duration-200 hover:bg-[#660000] shadow-xs active:scale-[0.99]">
+                        Sahkan Slot Sesi Strategi 30-Minit (Percuma)
+                    </a>
+                </div>
+                <p class="text-[10px] text-[#A22323] font-medium">
+                    Slot Persediaan Ramadan Q3 2026 Kini Hanya Tinggal SATU (1) Sahaja.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minimalist Footer -->
+    <footer class="w-full border-t border-[#E5E5E3] px-6 py-8 mx-auto max-w-7xl flex flex-col md:flex-row justify-between items-center text-[11px] text-[#6C6C70] gap-4">
+        <div>&copy; 2026 CAZZED DIGITAL SOLUTIONS. Hak Cipta Terpelihara. Dokumen Semakan Mozumeat - SULIT.</div>
+        <div class="flex gap-6">
+            <span>cazzed.my</span>
+            <span>ugotcazzed@gmail.com</span>
+        </div>
+    </footer>
+
+    <!-- Interactive Component Logic Script -->
+    <script>
+        // Interactive Scoring System Component
+        function updateExpertComment(title, score, comment) {
+            document.getElementById('active-panel-title').innerText = title;
+            document.getElementById('active-panel-score').innerText = score;
+            document.getElementById('active-panel-desc').innerText = comment;
+            
+            const items = document.querySelectorAll('.score-item');
+            items.forEach(item => {
+                item.classList.remove('border-bleed');
+                item.classList.add('border-[#E5E5E3]');
+                const label = item.querySelector('span');
+                if(label) label.classList.replace('text-bleed', 'text-[#1C1C1E]');
+            });
+            
+            const activeItem = event.currentTarget;
+            activeItem.classList.remove('border-[#E5E5E3]');
+            activeItem.classList.add('border-bleed');
+        }
+
+        // Interactive Timeline Tabs Component
+        function setActiveTimeline(tabId, title, description) {
+            const buttons = document.querySelectorAll('.timeline-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('border-bleed', 'text-bleed');
+                btn.classList.add('border-transparent', 'text-[#6C6C70]');
+            });
+
+            const targetBtn = document.getElementById(tabId);
+            targetBtn.classList.remove('border-transparent', 'text-[#6C6C70]');
+            targetBtn.classList.add('border-bleed', 'text-bleed');
+
+            document.getElementById('timeline-display-title').innerText = title;
+            document.getElementById('timeline-display-desc').innerText = description;
+        }
+    </script>
+</body>
+</html>
